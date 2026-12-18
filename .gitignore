@@ -27,6 +27,7 @@ defaultconfigs/
 mods/*.jar
 mods/*.jar.disabled
 
+defaultoptions.journal.json
 .probe/
 .github/
 .vscode/
