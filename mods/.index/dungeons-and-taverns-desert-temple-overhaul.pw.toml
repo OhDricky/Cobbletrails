@@ -1,0 +1,16 @@
+filename = 'dungeons-and-taverns-desert-temple-overhaul-v2.1.jar'
+name = 'Dungeons and Taverns Desert Temple Overhaul'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.10', '1.21.11', '1.21.9', '26.1', '26.1.1', '26.1.2', '26.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'dc112a74a2f9512745309e0b4eb62c9a6b7cf678f3a24aa380403d6b4967d18dd75b2367ad02eefd686dfadb7efcbbe8e70bff25562352d7853b62220b114a79'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/7JTDDmRT/versions/K2UQNEYD/dungeons-and-taverns-desert-temple-overhaul-v2.1.jar'
+
+[update.modrinth]
+mod-id = '7JTDDmRT'
+version = 'K2UQNEYD'

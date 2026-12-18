@@ -1,0 +1,16 @@
+filename = 'dungeons-and-taverns-nether-fortress-overhaul-v3.1.jar'
+name = 'Dungeons and Taverns Nether Fortress Overhaul'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.10', '1.21.11', '1.21.9', '26.1', '26.1.1', '26.1.2', '26.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '57b2e09a8eda73275fe1a232e17188258cfb389b3c33251ca235c36c8802cd08119d58bcf3db724030c7f72278c4d117e67c56798882f59eab5f02571af0924b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8Dbnvm77/versions/oRtwS6Q8/dungeons-and-taverns-nether-fortress-overhaul-v3.1.jar'
+
+[update.modrinth]
+mod-id = '8Dbnvm77'
+version = 'oRtwS6Q8'

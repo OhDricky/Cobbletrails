@@ -1,0 +1,16 @@
+filename = 'dungeons-and-taverns-jungle-temple-overhaul-v2.1.jar'
+name = 'Dungeons and Taverns Jungle Temple Overhaul'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.10', '1.21.11', '1.21.9', '26.1', '26.1.1', '26.1.2', '26.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '44562508ad724c5375f76c236f9367415df558d176c2a4f566469eca0c62e2ddb3a443556cf64feed2f0e1d5ed58e9691b748d9fc820441606e34d026e1b8798'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/oHjYCS0f/versions/Vpac7nZ4/dungeons-and-taverns-jungle-temple-overhaul-v2.1.jar'
+
+[update.modrinth]
+mod-id = 'oHjYCS0f'
+version = 'Vpac7nZ4'

@@ -1,0 +1,21 @@
+filename = 'asymmetricbattles-neoforge-1.5.6+1.21.1.jar'
+name = 'Asymmetric Battles API'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.5.6+1.21.1'
+
+[download]
+hash = '644c7c68210ddf6a99cd7ead3ddb1616b7f58adb14a1fef2df8a46b8e3c9936ac9850d756bdfc54ede30de140cbedbdbf677933afe577ad5a1e58d154807bb3e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/sI88vVWl/versions/yT1xcDmQ/asymmetricbattles-neoforge-1.5.6%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'sI88vVWl'
+version = 'yT1xcDmQ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MdwFAVRL'
+type = 'REQUIRED'

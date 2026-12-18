@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "facing=east,half=lower,origin=village": {
+      "model": "waystones:block/sandy_waystone_bottom_village",
+      "y": 90
+    },
+    "facing=east,half=upper,origin=village": {
+      "model": "waystones:block/sandy_waystone_top_village",
+      "y": 90
+    },
+    "facing=north,half=lower,origin=village": {
+      "model": "waystones:block/sandy_waystone_bottom_village"
+    },
+    "facing=north,half=upper,origin=village": {
+      "model": "waystones:block/sandy_waystone_top_village"
+    },
+    "facing=south,half=lower,origin=village": {
+      "model": "waystones:block/sandy_waystone_bottom_village",
+      "y": 180
+    },
+    "facing=south,half=upper,origin=village": {
+      "model": "waystones:block/sandy_waystone_top_village",
+      "y": 180
+    },
+    "facing=west,half=lower,origin=village": {
+      "model": "waystones:block/sandy_waystone_bottom_village",
+      "y": 270
+    },
+    "facing=west,half=upper,origin=village": {
+      "model": "waystones:block/sandy_waystone_top_village",
+      "y": 270
+    },
+
+
+    "facing=east,half=lower,origin=player": {
+      "model": "waystones:block/sandy_waystone_bottom",
+      "y": 90
+    },
+    "facing=east,half=upper,origin=player": {
+      "model": "waystones:block/sandy_waystone_top",
+      "y": 90
+    },
+    "facing=north,half=lower,origin=player": {
+      "model": "waystones:block/sandy_waystone_bottom"
+    },
+    "facing=north,half=upper,origin=player": {
+      "model": "waystones:block/sandy_waystone_top"
+    },
+    "facing=south,half=lower,origin=player": {
+      "model": "waystones:block/sandy_waystone_bottom",
+      "y": 180
+    },
+    "facing=south,half=upper,origin=player": {
+      "model": "waystones:block/sandy_waystone_top",
+      "y": 180
+    },
+    "facing=west,half=lower,origin=player": {
+      "model": "waystones:block/sandy_waystone_bottom",
+      "y": 270
+    },
+    "facing=west,half=upper,origin=player": {
+      "model": "waystones:block/sandy_waystone_top",
+      "y": 270
+    }
+  }
+}

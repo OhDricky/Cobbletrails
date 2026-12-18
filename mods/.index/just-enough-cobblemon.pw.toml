@@ -1,0 +1,30 @@
+filename = 'justenoughcobblemon-neoforge-1.4.0.jar'
+name = 'Just Enough Cobblemon'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.4.0'
+
+[download]
+hash = '1a99cc0e71e093a789593f1af65b11565e226567223b42a3ae8fba4266cd30a7beee665933dbb15f49172f35cd304788565e45683e02e5647a23eb279199c718'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8ZP0JLoK/versions/fsNNghuB/justenoughcobblemon-neoforge-1.4.0.jar'
+
+[update.modrinth]
+mod-id = '8ZP0JLoK'
+version = 'fsNNghuB'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MdwFAVRL'
+type = 'REQUIRED'
+version = 'PdOzYHKU'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'REQUIRED'

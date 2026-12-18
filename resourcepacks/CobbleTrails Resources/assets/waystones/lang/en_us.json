@@ -1,0 +1,13 @@
+{
+    "item.waystones.epitaph": "§eEpitaph",
+    "block.waystones.waystone": "§bWaystone",
+  "block.waystones.mossy_waystone": "§bMossy Waystone",
+  "block.waystones.sandy_waystone": "§bSandy Waystone",
+  "block.waystones.blackstone_waystone": "§bBlack Waystone",
+  "block.waystones.deepslate_waystone": "§bDeepslate Waystone",
+  "block.waystones.end_stone_waystone": "§bEnder Waystone",
+  "block.waystones.red_nether_bricks_waystone": "§bNether Waystone",
+  "block.waystones.purpur_waystone": "§bPurpur Waystone",
+  "block.waystones.prismarine_waystone": "§bPrismarine Waystone",
+  "block.waystones.mud_bricks_waystone": "§bMuddy Waystone"
+}

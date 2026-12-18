@@ -1,0 +1,29 @@
+filename = 'cobblemon_battle_tower-neoforge-1.11.24.jar'
+name = 'Cobblemon Battle Tower'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.11.24'
+
+[download]
+hash = '51a7b265e1fc9a1e3d25b4774b15b5896893127ab9721d473eeca12c67d1581c3a1fa9ae6b2a90686633a44305ee90b026b303a395d1e4190e88930577ba67d4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/v19DG9nW/versions/ZOUIqmra/cobblemon_battle_tower-neoforge-1.11.24.jar'
+
+[update.modrinth]
+mod-id = 'v19DG9nW'
+version = 'ZOUIqmra'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'CBfM2yw7'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MdwFAVRL'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'v7VZE8kh'
+type = 'REQUIRED'

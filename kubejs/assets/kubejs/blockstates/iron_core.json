@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "kubejs:block/iron_core",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "kubejs:block/iron_core"
+    },
+    "facing=south": {
+      "model": "kubejs:block/iron_core",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/iron_core",
+      "y": 270
+    }
+  }
+}

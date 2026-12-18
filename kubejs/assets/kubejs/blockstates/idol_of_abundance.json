@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=true": {
+      "model": "kubejs:block/idol_of_abundance_off"
+    },
+    "lit=false": {
+      "model": "kubejs:block/idol_of_abundance"
+    }
+  }
+}

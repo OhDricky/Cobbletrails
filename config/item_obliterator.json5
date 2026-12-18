@@ -1,0 +1,203 @@
+{
+  // -----------------------------------------------------------
+  //              Item Obliterator by ElocinDev
+  // -----------------------------------------------------------
+  //  
+  // How to add items?
+  //   - They are json strings, so you need to separate each
+  //     entry with a comma, except the last
+  //   - If you start an entry with !, it will be treated as a regular expression
+  //     Example: "!minecraft:.*_sword" to disable all swords
+  //  
+  // -----------------------------------------------------------
+  // Do not touch this
+  "configVersion": 2,
+  // -----------------------------------------------------------
+  // Items here will be unusable completely
+  //    Example: minecraft:diamond
+  "blacklisted_items": [
+    "galosphere:combustion_table",
+    "galosphere:palladium_bomb",
+    "galosphere:palladium_dust",
+    "lootr:trophy",
+    "!cobblenav:pokefinder_item_.*",
+    "mega_showdown:pedestal",
+    "!mega_showdown:mega_meteorid_.*_ore",
+    "mega_showdown:legend_plate",
+    "!mega_showdown:.*_tera_shard",
+    "mega_showdown:tera_orb",
+    "!mega_showdown:tera_pouch_.*",
+    "!mega_showdown:.*_z",
+    "mega_showdown:omni_ring",
+    "mega_showdown:sparkling_stone_light",
+    "mega_showdown:sparkling_stone_dark",
+    "!mega_showdown:z_ring_.*",
+    "!mega_showdown:.*_z_ring",
+    "!mega_showdown:.*_z_power_ring",
+    "mega_showdown:z_ring",
+    "mega_showdown:z_power_ring",
+    "mega_showdown:dynamax_candy",
+    "mega_showdown:dynamax_band",
+    "mega_showdown:max_soup",
+    "mega_showdown:sweet_max_soup",
+    "mega_showdown:wishing_star",
+    "mega_showdown:power_spot",
+    "mega_showdown:max_shroom",
+    "mega_showdown:wishing_star_crystal",
+    "mega_showdown:max_mushroom",
+    "fightorflight:pokestaff",
+    "fightorflight:oran_lucky_egg",
+    "suppsquared:copper_lantern",
+    "goated:barbaric_helmet",
+    "enchantwithmob:enchanter_hat",
+    "enchantwithmob:enchanter_clothes",
+    "enchantwithmob:enchanter_leggings",
+    "enchantwithmob:enchanter_boots",
+    "enchantwithmob:enchanters_bottle",
+    "enchantwithmob:mob_enchant_book",
+    "enchantwithmob:enchanters_book",
+    "galosphere:weapon_rack",
+    "galosphere:burrow_anchor",
+    "galosphere:light_stand",
+    "galosphere:chandelier",
+    "galosphere:soul_chandelier",
+    "galosphere:soul_light_stand",
+    "supplementaries:slice_map",
+    "supplementaries:altimeter",
+    "supplementaries:timber_frame",
+    "supplementaries:timber_brace",
+    "supplementaries:timber_cross_brace",
+    "suppsquared:metal_frame",
+    "suppsquared:metal_brace",
+    "suppsquared:metal_cross_brace",
+    "magicmirror:ice_mirror",
+    "!waystones:.*_sharestone",
+    "!friendsandfoes:.*_lightning_rod",
+    "!friendsandfoes:.*_copper_button",
+    "friendsandfoes:totem_of_freezing",
+    "friendsandfoes:totem_of_illusion",
+    "friendsandfoes:copper_button",
+    "ecologics:crab_claw",
+    "ecologics:crab_meat",
+    "ecologics:tropical_stew",
+    "waystones:twinbound_feather",
+    "waystones:return_scroll",
+    "waystones:blank_scroll",
+    "waystones:twinbound_feather",
+    "waystones:warp_scroll",
+    "mega_showdown:max_honey",
+    "cobblenav:pokenav_item_old",
+    "!clayworks:.*_decorated_pot",
+    "!ironchest:.*_chest_upgrade",
+    "ironchest:iron_chest",
+    "ironchest:copper_chest",
+    "ironchest:crystal_chest",
+    "ironchest:obsidian_chest",
+    "ironchest:dirt_chest",
+    "ironchest:trapped_iron_chest",
+    "ironchest:trapped_copper_chest",
+    "ironchest:trapped_crystal_chest",
+    "ironchest:trapped_obsidian_chest",
+    "ironchest:trapped_dirt_chest",
+    "cobblemonraiddens:raid_shard",
+    "cobblemonraiddens:catching_charm",
+    "!waystones:.*_portstone",
+    "ecologics:pot",
+    "!everycomp:q.*",
+    "everycomp:cab/quark/blossom_shelf",
+    "everycomp:faf/quark/blossom_beehive",
+    "!quark:azalea.*",
+    "!quark:stripped_azalea.*",
+    "suppsquared:quark/item_shelf_ancient",
+    "suppsquared:quark/way_sign_ancient",
+    "supplementaries:quark/cannon_boat_ancient",
+    "everycomp:faf/quark/ancient_beehive",
+    "everycomp:cab/quark/ancient_shelf",
+    "wetland_whimsy:ancient_brazier",
+    "wetland_whimsy:ancient_pot",
+    "wetland_whimsy:basic_incense",
+    "wetland_whimsy:boiling_incense",
+    "wetland_whimsy:brine_incense",
+    "wetland_whimsy:rot_incense",
+    "wetland_whimsy:webbed_incense",
+    "wetland_whimsy:sludge_charge",
+    "wetland_whimsy:ancient_coin",
+    "wetland_whimsy:filthy_bone",
+    "wetland_whimsy:filth_spawn_egg",
+    "wetland_whimsy:infected_spider_spawn_egg",
+    "wetland_whimsy:suspicious_mud",
+    "wetland_whimsy:crane_spawn_egg",
+    "ecologics:penguin_feather",
+    "quark:crab_shell",
+    "!clayworks:.*_terracotta_wall",
+    "clayworks:terracotta_wall",
+    "friendsandfoes:barnacle_tooth",
+    "galosphere:mole_spawn_egg",
+    "galosphere:mole_burrow",
+    "galosphere:tuff_dirt",
+    "galoshpere:mining_pouch",
+    "friendsandfoes:penguin_feather",
+    "cobblemonraiddens:raidite_ore",
+    "cobblemonraiddens:deepslate_raidite_ore",
+    "cobblemonraiddens:raidite",
+    "cobblemonraiddens:wishing_piece",
+    "friendsandfoes:buttercup",
+    "!ecologics:walnut.*",
+    "everycomp:faf/ecologics/walnut_beehive",
+    "everycomp:vanillabackport/ecologics/walnut_shelf",
+    "suppsquared:ecologics/item_shelf_walnut",
+    "supplementaries:ecologics/way_sign_walnut",
+    "supplementaries:ecologics/cannon_boat_walnut",
+    "ecologics:stripped_walnut_log",
+    "ecologics:stripped_walnut_wood",
+    "wetland_whimsy:fellcap_mushroom",
+    "wetland_whimsy:fellcap_mushroom_block",
+    "wetland_whimsy:aria_mushroom_block",
+    "wetland_whimsy:aria_mushroom",
+    "wetland_whimsy:aria_spores",
+    "mega_showdown:mega_meteorid_block",
+    "mega_showdown:mega_meteorid_radiated_block",
+    "mega_showdown:mega_meteorid_brick",
+    "mega_showdown:chiseled_mega_meteorid_block",
+    "mega_showdown:chiseled_mega_meteorid_brick",
+    "mega_showdown:polished_mega_meteorid_block",
+    "mega_showdown:keystone_ore",
+    "mega_showdown:mega_stone_crystal",
+    "cobblemonraiddens:raid_flare",
+    "cobblemonraiddens:raid_scanner"
+  ],
+  // -----------------------------------------------------------
+  // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.
+  // Use with caution! This is a very expensive operation and can cause lag if you have a lot of items blacklisted.
+  // 	
+  // 	 Example to disable a regeneration potion: Potion:"minecraft:regeneration"
+  // 	
+  // 	 You can also use regular expressions by starting the value with !
+  "blacklisted_nbt": [],
+  // -----------------------------------------------------------
+  // Items here will not be able to be right-clicked (Interact)
+  //    Example: minecraft:apple
+  "only_disable_interactions": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // Items here will not be able to be used to attack
+  //    Example: minecraft:diamond_sword
+  "only_disable_attacks": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // Items here will get their recipes disabled
+  // Keep in mind this already is applied to blacklisted items
+  "only_disable_recipes": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // If true, the mod will use a hashset to handle the blacklisted items
+  // This is a more optimized approach only if you have a lot of items blacklisted (20 or more is recommended)
+  // If you just have a small amount of items blacklisted, keep this false
+  //  
+  // [!] Enabling this will disable all regular expressions
+  // [!] Does not apply to NBT, only item blacklist / interaction / attack
+  "use_hashmap_optimizations": false
+}

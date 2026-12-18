@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "kubejs:block/ice_core",
+    "side": "minecraft:block/packed_ice",
+    "top": "minecraft:block/packed_ice"
+  }
+}

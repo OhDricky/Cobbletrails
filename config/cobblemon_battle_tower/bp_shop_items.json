@@ -1,0 +1,140 @@
+{
+  "_comment_1": "BP Shop Config",
+  "_comment_2": "Add items to override defaults or create custom ones",
+  "_comment_3": "For commands use 'command' instead of 'item_id', use {player} for player name",
+  "_comment_4": "Optional command context prefix: [player] or [server] (example: [server] pokegive {player} random shiny=true)",
+  
+  "load_default_items": true,
+  
+  "items": [
+  ],
+  
+  "_default_items": [
+    {
+      "id": "normal_gem",
+      "display_name": "Normal Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:normal_gem",
+      "quantity": 1
+    },
+    {
+      "id": "fire_gem",
+      "display_name": "Fire Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:fire_gem",
+      "quantity": 1
+    },
+    {
+      "id": "water_gem",
+      "display_name": "Water Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:water_gem",
+      "quantity": 1
+    },
+    {
+      "id": "grass_gem",
+      "display_name": "Grass Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:grass_gem",
+      "quantity": 1
+    },
+    {
+      "id": "electric_gem",
+      "display_name": "Electric Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:electric_gem",
+      "quantity": 1
+    },
+    {
+      "id": "ice_gem",
+      "display_name": "Ice Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:ice_gem",
+      "quantity": 1
+    },
+    {
+      "id": "fighting_gem",
+      "display_name": "Fighting Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:fighting_gem",
+      "quantity": 1
+    },
+    {
+      "id": "poison_gem",
+      "display_name": "Poison Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:poison_gem",
+      "quantity": 1
+    },
+    {
+      "id": "ground_gem",
+      "display_name": "Ground Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:ground_gem",
+      "quantity": 1
+    },
+    {
+      "id": "flying_gem",
+      "display_name": "Flying Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:flying_gem",
+      "quantity": 1
+    },
+    {
+      "id": "psychic_gem",
+      "display_name": "Psychic Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:psychic_gem",
+      "quantity": 1
+    },
+    {
+      "id": "bug_gem",
+      "display_name": "Bug Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:bug_gem",
+      "quantity": 1
+    },
+    {
+      "id": "rock_gem",
+      "display_name": "Rock Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:rock_gem",
+      "quantity": 1
+    },
+    {
+      "id": "ghost_gem",
+      "display_name": "Ghost Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:ghost_gem",
+      "quantity": 1
+    },
+    {
+      "id": "dragon_gem",
+      "display_name": "Dragon Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:dragon_gem",
+      "quantity": 1
+    },
+    {
+      "id": "dark_gem",
+      "display_name": "Dark Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:dark_gem",
+      "quantity": 1
+    },
+    {
+      "id": "steel_gem",
+      "display_name": "Steel Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:steel_gem",
+      "quantity": 1
+    },
+    {
+      "id": "fairy_gem",
+      "display_name": "Fairy Gem",
+      "bp_cost": 3,
+      "item_id": "cobblemon:fairy_gem",
+      "quantity": 1
+    }
+  ]
+}

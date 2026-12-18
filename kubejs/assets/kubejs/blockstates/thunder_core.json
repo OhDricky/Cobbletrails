@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "kubejs:block/thunder_core",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "kubejs:block/thunder_core"
+    },
+    "facing=south": {
+      "model": "kubejs:block/thunder_core",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/thunder_core",
+      "y": 270
+    }
+  }
+}

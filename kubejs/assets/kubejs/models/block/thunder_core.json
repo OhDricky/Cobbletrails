@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "kubejs:block/thunder_core",
+    "side": "cobblemon:block/evolution/thunder_stone_block",
+    "top": "cobblemon:block/evolution/thunder_stone_block"
+  }
+}

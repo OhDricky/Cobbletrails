@@ -1,0 +1,28 @@
+{
+	amountTooltip: true,
+	// Font options: "Vanilla", "Small", "Tiny"
+	customFont: "Vanilla",
+	shortenItemAmounts: true,
+	vanillaComparatorAmounts: false,
+	itemStackLimit: 64,
+	blockStackLimit: 64,
+	foodStackLimit: 64,
+	lowStackLimit: 16,
+	stewStackLimit: 16,
+	potionStackLimit: 16,
+	bucketStackLimit: 1,
+	playableStackLimit: 16,
+	vehicleStackLimit: 1,
+	bedStackLimit: 16,
+	bannerPatternStackLimit: 1,
+	enchantedBookStackLimit: 1,
+	nonStackableStackLimit: 1,
+	overrides: [
+		"ender_potions:potion_of_wormhole=16",
+		"ender_potions:potion_of_teleportation=16",
+		"minecraft:cake=16",
+		"cobblemon:poke_cake=16",
+		"supplementaries:pancake=64",
+		"minecraft:honey_bottle=16"
+	]
+}

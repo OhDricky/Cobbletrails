@@ -1,0 +1,21 @@
+filename = 'true-ending-v1.1.2d.zip'
+name = 'True Ending - Ender Dragon Overhaul'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.2d'
+
+[download]
+hash = '9989c4998d6f152ff81c823d60ea82e81a4347af3d9e07db8c935f85f3bb951b781b0f85ecaa4f87c44723599de21acaf64577f90eebd6828170b786e580f440'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MCnBYP0b/versions/ynFyyU6J/true-ending-v1.1.2d.zip'
+
+[update.modrinth]
+mod-id = 'MCnBYP0b'
+version = 'ynFyyU6J'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ZltblCOt'
+type = 'OPTIONAL'
