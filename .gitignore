@@ -21,6 +21,7 @@ showdown-backup/
 texturepacks/
 XaeroWaypoints_*/
 downloads/
+local/
 
 mods/*.jar
 mods/*.jar.disabled
