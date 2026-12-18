@@ -28,6 +28,7 @@ mods/*.jar
 mods/*.jar.disabled
 
 defaultoptions.journal.json
+internalCHANGELOG.md
 .probe/
 .github/
 .vscode/
