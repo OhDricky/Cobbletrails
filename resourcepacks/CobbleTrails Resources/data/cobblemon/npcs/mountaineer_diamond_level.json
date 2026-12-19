@@ -1,0 +1,236 @@
+{
+  "hitbox": "player",
+  "canDespawn": true,
+  "isMovable": true,
+  "isInvulnerable": false,
+  "isLeashable": false,
+  "allowProjectileHits": true,
+  "battleConfiguration": {
+    "canChallenge": true
+  },
+  "skill": 5,
+  "autoHealParty": true,
+  "randomizePartyOrder": false,
+  "hideNameTag": true,
+  "ai": [
+    {
+      "type": "cobblemon:apply_behaviours",
+      "behaviours": [
+        "cobblemon:core",
+        "cobblemon:chats",
+        "cobblemon:battler", 
+        "cobblemon:looks_around",
+        "cobblemon:wanders",
+        "cobblemon:panics",
+        "cobblemon:battle_scripts"
+      ]
+    }
+  ],
+    "resourceIdentifier": "cobblemon:mountaineer_diamond_level",
+    "interaction": {
+        "type": "dialogue",
+        "dialogue": "cobblemon:generic_trainer_interact_diamond"
+    },
+    "names": [
+        "Mountaineer"
+    ],
+    "party": {
+        "type": "pool",
+        "minPokemon": "5",
+        "maxPokemon": "6",
+        "isStatic": false,
+        "useFixedRandom": true,
+        "pool": [
+            {
+              "pokemon": "golem",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "dubwool",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "gogoat",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "frosmoth",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "aggron",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "diggersby",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "machamp",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "lopunny",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "torkoal",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "throh",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "sawk",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "sawsbuck",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "staraptor",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "unfezant",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "annihilape",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "grumpig",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "medicham",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "ursarluna",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "hariyama",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "vanilluxe",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "avalugg",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "avalugg hisuian",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "lycanroc",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "braviary",
+              "weight": 1,
+              "level": "q.random(54, 55, 56)"
+            },
+            {
+              "pokemon": "darmanitan galarian",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "electivire",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "sneasler",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "hitmonlee",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "hitmonchan",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "hitmontop",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "manectric",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "lucario",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "baxcalibur",
+              "weight": 1,
+              "level": "q.random(54, 55, 56)"
+            },
+            {
+              "pokemon": "snorlax",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+             {
+              "pokemon": "metagross",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "haxorus",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "garchomp",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "tyranitar",
+              "weight": 1,
+              "level": "q.random(55, 56)"
+            }
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "key": {
+    "G": {
+      "item": "cobblemon:fighting_gem"
+    },
+    "B": {
+      "item": "minecraft:black_dye"
+    },
+    "F": {
+      "item": "supplementaries:flax"
+    }
+  },
+  "pattern": [
+    "B  ",
+    "FGF",
+    "  B"
+  ],
+  "result": {
+    "id": "cobblemon:black_belt"
+  },
+  "type": "minecraft:crafting_shaped"
+}

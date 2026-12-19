@@ -1,0 +1,25 @@
+{
+   "enabled": true,
+   "neededInstalledMods": [],
+   "neededUninstalledMods": [],
+   "spawns": [
+       {
+           "id": "entei-1",
+           "pokemon": "entei",
+           "presets": [
+               "natural"
+           ],
+           "type": "pokemon",
+           "context": "grounded",
+           "bucket": "ultra-rare",
+           "level": "65",
+           "weight": 3.0,
+           "condition": {
+            "canSeeSky": true,
+               "biomes": [
+                   "#cobblemon:is_badlands"
+               ]
+           }
+    }
+   ]
+}

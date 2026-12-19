@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "amount": 0,
+  "operation": "set",
+  "order": 1,
+  "icon": "mega_showdown:gui/slot/z_slot"
+}

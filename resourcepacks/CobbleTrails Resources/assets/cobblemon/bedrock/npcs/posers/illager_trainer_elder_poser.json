@@ -1,0 +1,26 @@
+{
+  "portraitScale": 2.3,
+  "portraitTranslation": [0.0, 1.1, 0.0],
+  "profileScale": 1.0,
+  "profileTranslation": [0.0, -0.5, 0.0],
+  "properties": {
+    "item_display_context": "THIRD_PERSON_RIGHT_HAND",
+    "item_right_display_context": "THIRD_PERSON_RIGHT_HAND",
+    "item_left_display_context": "THIRD_PERSON_LEFT_HAND"
+  },
+  "animations": {
+    "win": "q.bedrock_primary('illager_trainer_elder', 'win', q.curve('symmetrical'))",
+    "lose": "q.bedrock_primary('illager_trainer_elder', 'lose', q.curve('symmetrical'))",
+    "send_out": "q.bedrock_primary('illager_trainer_elder', 'send_out', q.curve('symmetrical'), q.exclude_labels('look'))",
+    "recall": "q.bedrock_primary('illager_trainer_elder', 'return', q.curve('symmetrical'), q.exclude_labels('look'))"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": ["STAND", "WALK", "FLOAT", "SWIM", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('illager_trainer_elder', 'idle')"
+      ]
+    }
+  }
+}

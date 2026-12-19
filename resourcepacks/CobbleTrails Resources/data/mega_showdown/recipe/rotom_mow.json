@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:copper_block"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "M": {
+      "item": "minecraft:minecart"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "G": {
+      "item": "supplementaries:cog_block"
+    }
+  },
+  "pattern": [
+    " C ",
+    "BMB",
+    "GRG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mega_showdown:rotom_mow"
+  }
+}

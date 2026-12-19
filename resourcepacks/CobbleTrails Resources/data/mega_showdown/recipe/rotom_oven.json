@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:copper_block"
+    },
+    "D": {
+      "item": "minecraft:blaze_powder"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "T": {
+      "item": "minecraft:iron_trapdoor"
+    },
+    "C": {
+      "item": "supplementaries:cog_block"
+    }
+  },
+  "pattern": [
+    "CBC",
+    "DTD",
+    "BRB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mega_showdown:rotom_oven"
+  }
+}

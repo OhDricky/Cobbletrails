@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "entities": [
+    "minecraft:player"
+  ],
+  "slots": [
+    "mega_slot"
+  ]
+}

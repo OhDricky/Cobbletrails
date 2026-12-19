@@ -1,0 +1,17 @@
+{
+  "condition": {
+    "maxY": 62,
+    "neededBaseBlocks": [
+      "#minecraft:stone_bricks",
+      "minecraft:oak_planks",
+      "minecraft:spruce_planks",
+      "minecraft:polished_andesite",
+      "minecraft:cobblestone",
+      "minecraft:mossy_cobblestone"
+    ],
+    "neededNearbyBlocks": [
+      "minecraft:cracked_stone_bricks",
+      "minecraft:mossy_stone_bricks"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "PRP",
+    "IDI"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "D": {
+      "tag": "c:dusts/redstone"
+    },
+    "R": {
+      "item": "cobblemon:max_revive"
+    },
+    "P": {
+      "item": "galosphere:palladium_ingot"
+    }
+  },
+  "result": {
+    "id": "cobblemon:healing_machine"
+  }
+}

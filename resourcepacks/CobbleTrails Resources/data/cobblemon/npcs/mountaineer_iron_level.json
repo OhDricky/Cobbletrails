@@ -1,0 +1,266 @@
+{
+  "hitbox": "player",
+  "canDespawn": true,
+  "isMovable": true,
+  "isInvulnerable": false,
+  "isLeashable": false,
+  "allowProjectileHits": true,
+  "battleConfiguration": {
+    "canChallenge": true
+  },
+  "skill": 5,
+  "autoHealParty": true,
+  "randomizePartyOrder": false,
+  "hideNameTag": true,
+  "ai": [
+    {
+      "type": "cobblemon:apply_behaviours",
+      "behaviours": [
+        "cobblemon:core",
+        "cobblemon:chats",
+        "cobblemon:battler", 
+        "cobblemon:looks_around",
+        "cobblemon:wanders",
+        "cobblemon:panics",
+        "cobblemon:battle_scripts"
+      ]
+    }
+  ],
+    "resourceIdentifier": "cobblemon:mountaineer_iron_level",
+    "interaction": {
+        "type": "dialogue",
+        "dialogue": "cobblemon:generic_trainer_interact_iron"
+    },
+    "names": [
+        "Mountaineer"
+    ],
+    "party": {
+        "type": "pool",
+        "minPokemon": "2",
+        "maxPokemon": "3",
+        "isStatic": false,
+        "useFixedRandom": true,
+        "pool": [
+            {
+              "pokemon": "geodude",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24)"
+            },
+            {
+              "pokemon": "graveler",
+              "weight": 1,
+              "level": "q.random(25, 26)"
+            },
+            {
+              "pokemon": "wooloo",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23)"
+            },
+            {
+              "pokemon": "dubwool",
+              "weight": 1,
+              "level": "q.random(24, 25, 26)"
+            },
+            {
+              "pokemon": "skiddo",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "frosmoth",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "aron",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "bunnelby",
+              "weight": 1,
+              "level": "q.random(18, 19)"
+            },
+            {
+              "pokemon": "diggersby",
+              "weight": 1,
+              "level": "q.random(21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "machop",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "lopunny",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "deerling",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "staravia",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "pidove",
+              "weight": 1,
+              "level": "q.random(18, 19, 20)"
+            },
+            {
+              "pokemon": "tranquill",
+              "weight": 1,
+              "level": "q.random(21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "mankey",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "spoink",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "meditite",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "teddiursa",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "makuhita",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23)"
+            },
+            {
+              "pokemon": "hariyama",
+              "weight": 1,
+              "level": "q.random(24, 25, 26)"
+            },
+            {
+              "pokemon": "vanillite",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "bergmite",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "rockruff",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24)"
+            },
+            {
+              "pokemon": "lycanroc",
+              "weight": 1,
+              "level": "q.random(25, 26)"
+            },
+            {
+              "pokemon": "rufflet",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "darumaka galarian",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "elekid",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "sneasel hisuian",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "tyrogue",
+              "weight": 1,
+              "level": "q.random(18, 19)"
+            },
+            {
+              "pokemon": "hitmonlee",
+              "weight": 1,
+              "level": "q.random(20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "hitmonchan",
+              "weight": 1,
+              "level": "q.random(20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "hitmontop",
+              "weight": 1,
+              "level": "q.random(20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "electrike",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25)"
+            },
+            {
+              "pokemon": "manectric",
+              "weight": 1,
+              "level": "q.random(26)"
+            },
+            {
+              "pokemon": "riolu",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "frigibax",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "munchlax",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "beldum",
+              "weight": 1,
+              "level": "q.random(18, 19)"
+            },
+             {
+              "pokemon": "metang",
+              "weight": 1,
+              "level": "q.random(20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "axew",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            },
+            {
+              "pokemon": "gible",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23)"
+            },
+            {
+              "pokemon": "gabite",
+              "weight": 1,
+              "level": "q.random(24, 25, 26)"
+            },
+            {
+              "pokemon": "larvitar",
+              "weight": 1,
+              "level": "q.random(18, 19, 20, 21, 22, 23, 24, 25, 26)"
+            }
+        ]
+    }
+}

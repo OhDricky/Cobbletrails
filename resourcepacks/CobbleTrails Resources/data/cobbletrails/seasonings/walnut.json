@@ -1,0 +1,8 @@
+{
+  "ingredient": "ecologics:walnut",
+  "colour": "brown",
+  "food": {
+    "hunger": 1,
+    "saturation": 0.0
+  }
+}

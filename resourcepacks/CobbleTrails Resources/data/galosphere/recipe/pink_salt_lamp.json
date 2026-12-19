@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": {
+      "item": "galosphere:pink_salt_shard"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "S": {
+      "tag": "c:ingots/palladium"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PGP",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "galosphere:pink_salt_lamp"
+  }
+}

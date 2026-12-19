@@ -1,0 +1,33 @@
+{
+   "enabled": true,
+   "neededInstalledMods": [],
+   "neededUninstalledMods": [],
+   "spawns": [
+       {
+           "id": "thundurus-1",
+           "pokemon": "thundurus",
+           "presets": [
+               "natural",
+               "treetop"
+           ],
+           "type": "pokemon",
+           "context": "grounded",
+           "bucket": "ultra-rare",
+           "level": "65",
+           "weight": 15,
+           "condition": {
+            "canSeeSky": true,
+               "biomes": [
+                   "#cobblemon:is_overworld"
+               ],
+               "isThundering": true
+           },
+           "anticondition": {
+        "biomes": [
+          "#cobblemon:is_arid",
+          "#cobblemon:is_snowy"
+        ]
+      }    
+    }
+   ]
+}

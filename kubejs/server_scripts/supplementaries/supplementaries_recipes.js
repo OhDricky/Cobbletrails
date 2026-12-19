@@ -6,164 +6,372 @@ ServerEvents.recipes(event => {
         'minecraft:string',
         'supplementaries:rope'
     )
-    event.shaped(
-    Item.of('suppsquared:sack_white', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:white_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_light_gray', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:light_gray_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_gray', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:gray_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_black', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:black_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_brown', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:brown_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_red', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:red_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_orange', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:orange_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_yellow', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:yellow_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_lime', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:lime_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_green', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:green_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_cyan', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:cyan_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_light_blue', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:light_blue_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_blue', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:blue_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_purple', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:purple_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_magenta', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:magenta_bundle'
-})
-event.shaped(
-    Item.of('suppsquared:sack_pink', 1), 
-    [
-  'FFF',
-  'FBF',
-  'FFF'
-    ], {
-  F: 'supplementaries:flax',
-  B: 'minecraft:pink_bundle'
-})
+    event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:white_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_white',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:light_gray_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_light_gray',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:gray_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_gray',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:black_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_black',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:brown_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_brown',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:red_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_red',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:orange_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_orange',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:yellow_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_yellow',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:lime_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_lime',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:green_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_green',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:cyan_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_cyan',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:light_blue_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_light_blue',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:blue_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_blue',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:purple_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_purple',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:magenta_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_magenta',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      'FFF',
+      'FBF',
+      'FFF'
+    ],
+    key: {
+      F: { item: 'supplementaries:flax' },
+      B: {
+        type: 'neoforge:components',
+        items: ['minecraft:pink_bundle'],
+        components: {
+          'minecraft:bundle_contents': []
+        },
+        strict: true
+      }
+    },
+    result: {
+      id: 'suppsquared:sack_pink',
+      count: 1
+    }
+  })
 })

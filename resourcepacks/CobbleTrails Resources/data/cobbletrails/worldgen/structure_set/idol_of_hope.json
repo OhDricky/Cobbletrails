@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "cobbletrails:idol_of_hope",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 20,
+    "salt": 8912801
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "placement": {
+        "type": "minecraft:random_spread",
+        "spacing": 250,
+        "separation": 60,
+        "salt": 693801184,
+        "spread_type": "linear"
+    },
+    "structures": [
+        {
+            "structure": "cobbletrails:spirit_lake",
+            "weight": 2
+        }
+    ]
+}

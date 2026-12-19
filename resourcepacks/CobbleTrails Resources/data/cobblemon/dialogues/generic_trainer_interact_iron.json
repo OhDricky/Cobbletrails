@@ -1,0 +1,35 @@
+{
+    "initializationAction": [
+        "q.npc.set_chatting();"
+    ],
+    "pages": [
+        {
+            "id": "battle_prompt",
+            "lines": [
+                {
+                    "type": "expression",
+                    "expression": "'Do you wish to challenge this trainer?                                                                                 §lLevel Range: 18-26'"
+                }
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "§a✔",
+                        "value": "battle",
+                        "action": [
+                            "q.dialogue.close();",
+                            "v.battle = q.npc.start_battle(q.player);"
+                        ]
+                    },
+                    {
+                        "text": "§c❌",
+                        "value": "no",
+                        "action": "q.dialogue.close();"
+                    }
+                ]
+            }
+        }
+    ]
+}

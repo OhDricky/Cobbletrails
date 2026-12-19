@@ -1,0 +1,162 @@
+{
+  "hitbox": "player",
+  "canDespawn": true,
+  "isMovable": true,
+  "isInvulnerable": false,
+  "isLeashable": false,
+  "allowProjectileHits": true,
+  "battleConfiguration": {
+    "canChallenge": true
+  },
+  "skill": 5,
+  "autoHealParty": true,
+  "randomizePartyOrder": false,
+  "hideNameTag": true,
+  "ai": [
+    {
+      "type": "cobblemon:apply_behaviours",
+      "behaviours": [
+        "cobblemon:core",
+        "cobblemon:chats",
+        "cobblemon:battler", 
+        "cobblemon:looks_around",
+        "cobblemon:wanders",
+        "cobblemon:panics",
+        "cobblemon:battle_scripts"
+      ]
+    },
+     {
+      "type": "set_variables",
+      "variableValues": {
+        "on_player_wins": "'q.run_script(\\'cobblemon:mystic_trainer_diamond_level_defeated\\');'"
+      }
+    }
+  ],
+    "resourceIdentifier": "cobblemon:mystic_trainer_diamond_level",
+    "interaction": {
+        "type": "dialogue",
+        "dialogue": "cobblemon:generic_trainer_interact_diamond"
+    },
+    "names": [
+        "Mysticer"
+    ],
+    "party": {
+        "type": "pool",
+        "minPokemon": "5",
+        "maxPokemon": "6",
+        "isStatic": false,
+        "useFixedRandom": true,
+        "pool": [
+            {
+              "pokemon": "rapidash galarian",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "alakazam",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "reuniclus",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "wobbuffet",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "hatterene",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "hypno",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "gardevoir",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "bronzong",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "mrmime",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "chimecho",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "musharna",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "gothitelle",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "beheeyem",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "meowstic",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "espathra",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "malamar",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "gengar",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "mismagius",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "banette",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "dusknoir",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "chandelure",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            },
+            {
+              "pokemon": "polteageist",
+              "weight": 1,
+              "level": "q.random(48, 49, 50, 51, 52, 53, 54, 55, 56)"
+            }
+        ]
+    }
+}

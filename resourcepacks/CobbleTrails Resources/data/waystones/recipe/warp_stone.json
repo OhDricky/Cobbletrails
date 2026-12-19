@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "L": {
+      "item": "kubejs:eye_of_transposition"
+    }
+  },
+  "pattern": [
+    "AEA",
+    "ELE",
+    "AEA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "waystones:warp_stone"
+  }
+}

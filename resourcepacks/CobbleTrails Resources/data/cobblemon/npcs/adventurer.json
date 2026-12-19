@@ -1,0 +1,83 @@
+{
+  "hitbox": "player",
+  "canDespawn": false,
+  "isMovable": true,
+  "isInvulnerable": false,
+  "isLeashable": false,
+  "allowProjectileHits": true,
+  "battleConfiguration": {
+    "canChallenge": true
+  },
+  "skill": 5,
+  "autoHealParty": false,
+  "randomizePartyOrder": false,
+  "hideNameTag": true,
+  "ai": [
+    {
+      "type": "cobblemon:apply_behaviours",
+      "behaviours": [
+        "cobblemon:core",
+        "cobblemon:retaliates",
+        "cobblemon:fights_melee",
+        "cobblemon:chats",
+        "cobblemon:battler",
+        "cobblemon:looks_around",
+        "cobblemon:wanders"
+
+      ]
+    }
+  ],
+    "resourceIdentifier": "cobblemon:adventurer",
+    "interaction": {
+        "type": "dialogue",
+        "dialogue": "cobblemon:adventurer"
+    },
+    "names": [
+        "Adventurer"
+    ],
+    "party": {
+        "type": "pool",
+        "minPokemon": "6",
+        "maxPokemon": "6",
+        "isStatic": false,
+        "useFixedRandom": true,
+        "pool": [
+            {
+                "pokemon": "natu held_item=cobblemon:light_clay ability=magic_bounce nature=timid moves=featherdance,lightscreen,reflect,nightshade hp_iv=31 attack_iv=0 special_defense_iv=31 speed_iv=31 defense_iv=31 special_attack_iv=31 hp_ev=252 speed_ev=252",
+                "weight": "1",
+                "selectableTimes": "1",
+                "level": "q.player.party.highest_level - 2"
+            },
+                        {
+                "pokemon": "plusle held_item=cobblemon:magnet ability=lightningrod nature=modest moves=shockwave,quickattack,encore,nuzzle attack_iv=0 hp_iv=31 defense_iv=31 speed_iv=31 special_attack_iv=31 special_defense_iv=31 special_attack_ev=252 speed_ev=252",
+                "weight": "1",
+                "selectableTimes": "1",
+                "level": "q.player.party.highest_level - 1"
+            },
+            {
+                "pokemon": "farfetchd held_item=cobblemon:medicinal_leek ability=defiant nature=jolly moves=furyattack,nightslash,peck,roost attack_iv=31 special_attack_iv=0 defense_iv=31 special_defense_iv=31 speed_iv=31 hp_iv=31 attack_ev=252 speed_ev=252",
+                "weight": "1",
+                "selectableTimes": "1",
+                "level": "q.player.party.highest_level - 2"
+            },
+            {
+                "pokemon": "torchic held_item:cobblemon:charcoal_stick ability=speedboost nature=jolly moves=flamecharge,peck,detect,batonpass attack_iv=31 hp_iv=31 special_defense_iv=31 defense_iv=31 speed_iv=31 special_attack_iv=0 attack_ev=252 speed_ev=252",
+                "weight": "1",
+                "selectableTimes": "1",
+                "level": "q.player.party.highest_level - 1"
+            },
+            {
+                "pokemon": "munchlax held_item:cobblemon:berry_juice ability=thickfat nature=adamant moves=pursuit,chipaway,recycle,whirlwind attack_iv=31 hp_iv=31 special_defense_iv=31 defense_iv=31 speed_iv=31 special_attack_iv=0 attack_ev=252 hp_ev=252",
+                "weight": "1",
+                "selectableTimes": "1",
+                "level": "q.player.party.highest_level + 1"
+            },
+            {
+                "pokemon": "marill held_item:cobblemon:mystic_water ability=hugepower nature=adamant moves=helpinghand,aquajet,slam,aquatail attack_iv=31 hp_iv=31 special_defense_iv=31 defense_iv=31 speed_iv=31 special_attack_iv=0 attack_ev=252 hp_ev=252",
+                "weight": "1",
+                "selectableTimes": "1",
+                "level": "q.player.party.highest_level"
+            }
+        ]
+    }
+}

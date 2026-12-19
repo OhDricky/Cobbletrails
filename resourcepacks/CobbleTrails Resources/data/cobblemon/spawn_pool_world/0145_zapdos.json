@@ -1,0 +1,26 @@
+{
+   "enabled": true,
+   "neededInstalledMods": [],
+   "neededUninstalledMods": [],
+   "spawns": [
+       {
+           "id": "zapdos-1",
+           "pokemon": "zapdos",
+           "presets": [
+               "natural",
+               "treetop"
+           ],
+           "type": "pokemon",
+           "context": "grounded",
+           "bucket": "ultra-rare",
+           "level": "65",
+           "weight": 3.5,
+           "condition": {
+            "canSeeSky": true,
+               "biomes": [
+                   "#cobblemon:is_savanna"
+               ]
+           }
+    }
+   ]
+}

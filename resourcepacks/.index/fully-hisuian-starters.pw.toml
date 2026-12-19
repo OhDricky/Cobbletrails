@@ -1,18 +1,21 @@
-filename = 'Fully Hisuian Starters 1.1.1.zip'
+filename = 'Fully Hisuian Starters 1.1.2.zip'
 name = 'Fully Hisuian Starters (Cobblemon)'
-side = 'client'
-x-prismlauncher-dependencies = []
+side = ''
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.1.1'
+x-prismlauncher-version-number = '1.1.2'
 
 [download]
-hash = 'c147cbb1eb7a8c5c13c40e7ea28ad8f3d0e38d1e6b171262f45f32d030400b40f6ab40fee1c15cad96f6606ce91edef03c308d785c4921bb095a4ef88c0c5426'
+hash = 'b5298e0832368c804a0886bc64a0c1fb9313f800b4d112c35cb3aa632ef744a59282987b7e031ef76b6064a6066f62554ea22ad289263e16656f3fe0eac0e209'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/5vRvzDPO/versions/6RwfalgE/Fully Hisuian Starters 1.1.1.zip'
+url = 'https://cdn.modrinth.com/data/5vRvzDPO/versions/zVd5RT2u/Fully Hisuian Starters 1.1.2.zip'
 
 [update.modrinth]
 mod-id = '5vRvzDPO'
-version = '6RwfalgE'
+version = 'zVd5RT2u'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MdwFAVRL'
+type = 'REQUIRED'

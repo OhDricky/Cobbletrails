@@ -1,0 +1,216 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "cobblemon:hearty_grains"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:slime_ball"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:beetroot"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:bald_cypress_log"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:fellcap_mushroom"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:aria_spores"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:growth_pottery_sherd",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:music_disc_nuke_the_swamps"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:dots_armor_trim_smithing_template"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:raw_iron",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "galosphere:raw_palladium",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:raw_copper",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:iron_nugget",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "galosphere:palladium_nugget",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:amethyst_shard",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "galosphere:lumiere_shard",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "galosphere:allurite_shard",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:lemonstone"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:lemonstone_bricks"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:polished_lemonstone"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:lemonstone_pillar"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:lemonstone_stairs"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:lemonstone_brick_stairs"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:polished_lemonstone_stairs"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:chain"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:stick"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "supplementaries:rope"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:bowl"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"effects": [
+								{
+									"type": "minecraft:poison",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:saturation",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:hunger",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:luck",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:unluck",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:blindness",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:darkness",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								}
+							],
+							"function": "minecraft:set_stew_effect"
+						}
+					],
+					"name": "minecraft:suspicious_stew"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:arrow",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:tipped_arrow",
+					"functions": [
+				{
+					"function": "minecraft:set_potion",
+					"id": "minecraft:poison"
+				}
+			]
+				}
+			],
+			
+			"rolls": 1.0
+		}
+	],
+	"random_sequence": "wetland_whimsy:suspicious_mud_common"
+}

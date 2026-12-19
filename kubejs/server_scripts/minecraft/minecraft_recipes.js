@@ -178,142 +178,534 @@ event.remove(
             id: 'minecraft:shulker_box'
         }
     )
-    event.shaped('minecraft:shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'supplementaries:sack'
-})
-event.shaped('minecraft:white_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_white'
-})
-event.shaped('minecraft:light_gray_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_light_gray'
-})
-event.shaped('minecraft:gray_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_gray'
-})
-event.shaped('minecraft:black_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_black'
-})
-event.shaped('minecraft:brown_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_brown'
-})
-event.shaped('minecraft:red_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_red'
-})
-event.shaped('minecraft:orange_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_orange'
-})
-event.shaped('minecraft:yellow_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_yellow'
-})
-event.shaped('minecraft:lime_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_lime'
-})
-event.shaped('minecraft:green_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_green'
-})
-event.shaped('minecraft:cyan_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_cyan'
-})
-event.shaped('minecraft:light_blue_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_light_blue'
-})
-event.shaped('minecraft:blue_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_blue'
-})
-event.shaped('minecraft:purple_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_purple'
-})
-event.shaped('minecraft:magenta_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_magenta'
-})
-event.shaped('minecraft:pink_shulker_box', [
-  ' S ',
-  ' B ',
-  ' S '
-], {
-  S: 'minecraft:shulker_shell',
-  B: 'suppsquared:sack_pink'
-})
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['supplementaries:sack'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['supplementaries:sack'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+      
+    },
+    result: {
+      id: 'minecraft:shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+     B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_white'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_white'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:white_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_light_gray'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_light_gray'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:light_gray_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_gray'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_gray'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:gray_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_black'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_black'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:black_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_brown'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_brown'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:brown_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_red'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_red'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:red_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_orange'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_orange'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:orange_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_yellow'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_yellow'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:yellow_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_lime'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_lime'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:lime_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_green'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_green'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:green_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_cyan'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_cyan'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:cyan_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_blue'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_blue'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:blue_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_light_blue'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_light_blue'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:light_blue_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_purple'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_purple'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:purple_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_magenta'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_magenta'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:magenta_shulker_box',
+      count: 1
+    }
+  })
+event.custom({
+    type: 'minecraft:crafting_shaped',
+    pattern: [
+      ' S ',
+      ' B ',
+      ' S '
+    ],
+    key: {
+      S: { item: 'minecraft:shulker_shell' },
+      B: [
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_pink'],
+        components: {},
+        strict: true
+      },
+      {
+        type: 'neoforge:components',
+        items: ['suppsquared:sack_pink'],
+        components: {
+          'minecraft:container': []
+        },
+        strict: true
+      }
+    ]
+    },
+    result: {
+      id: 'minecraft:pink_shulker_box',
+      count: 1
+    }
+  })
 event.shaped('minecraft:elytra', [
   ' T ',
   'PHP',

@@ -1,0 +1,18 @@
+{
+  "target": "cobblemon:ursaring",
+  "evolutions": [
+    {
+      "id": "bloodmoon_ursaluna",
+      "variant": "item_interact",
+      "result": "ursaluna bloodmoon",
+      "consumeHeldItem": true,
+      "requirements": [
+        {
+          "variant": "lunar_event",
+          "lunarEvent": "enhancedcelestials:blood_moon"
+        }
+      ],
+      "requiredContext": "kubejs:nether_peat_block"
+    }
+  ]
+}

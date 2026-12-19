@@ -1,4 +1,32 @@
 <details>
+<summary><h1>Alpha v0.2.1</h1></summary>
+
+## Mod Additions:
+- quick-pack
+
+## Mod Removals:
+- Entity Texture Feature
+
+## Content Changes:
+- Mountaineer Trainers now use the sounds from their Minecraft Dungeons counterpart.
+- Trainers now appear on the map.
+
+## Bug Fixes:
+- Hisuian Oshowatt and Dewott now correctly display their models.
+- You can no longer use Bundles that contain items to craft Sacks.
+- You can no longer use Sacks that contain items to craft Shulkers.
+
+## Backend Changes:
+- Removed redundant textures from the Cobbletrails Resourcepack.
+
+## Resource Pack Changes:
+- Fully Hisuian Starters (Cobblemon) -> 1.1.2
+- Modern Waystones Textures -> 2.0
+- E19 - Cobblemon Minimap Icons -> 1.5.10
+
+</details>
+
+<details>
 <summary><h1>Alpha v0.2.0</h1></summary>
 
 ## Modpack Additions

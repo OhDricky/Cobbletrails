@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "charcoal_stick",
+  "pattern": [
+    "ACA",
+    "ASA",
+    "ACA"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:charcoal"
+    },
+    "S": {
+      "item": "cobblemon:fire_gem"
+    },
+    "A": {
+      "item": "supplementaries:ash"
+    }
+  },
+  "result": {
+    "id": "cobblemon:charcoal_stick"
+  }
+}

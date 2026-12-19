@@ -1,0 +1,16 @@
+{
+  "condition": {
+	"structures": [
+	  "minecraft:end_city",
+	  "the_beyond:bridge"
+    ],
+	"neededBaseBlocks": [
+      "minecraft:end_stone_bricks",
+	  "minecraft:purpur_block",
+	  "minecraft:purpur_pillar"
+    ],
+	"neededNearbyBlocks": [
+      "#cobblemon:end_city_blocks"
+	]
+  }
+}

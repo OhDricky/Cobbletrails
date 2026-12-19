@@ -1,0 +1,30 @@
+{
+  "name": "Spirit Lake",
+  "type": "cobblemon:natural",
+  "spawns": [
+    {
+      "species": "uxie",
+      "bucket": "ultra-rare",
+      "spawnablePositionType": "grounded",
+      "weight": 45.0,
+      "levelRange": "70",
+      "phases": "1-4"
+    },
+    {
+      "species": "mesprit",
+      "bucket": "ultra-rare",
+      "spawnablePositionType": "grounded",
+      "weight": 45.0,
+      "levelRange": "70",
+      "phases": "1-4"
+    },
+    {
+      "species": "azelf",
+      "bucket": "ultra-rare",
+      "spawnablePositionType": "grounded",
+      "weight": 45.0,
+      "levelRange": "70",
+      "phases": "1-4"
+    }
+  ]
+}

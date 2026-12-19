@@ -1,0 +1,159 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:growth_pottery_sherd"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "wetland_whimsy:sealed_pottery_sherd",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:iron_ingot",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "galosphere:palladium_ingot",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "galosphere:lumiere_shard",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "galosphere:allurite_shard",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:copper_ingot"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:diamond"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:emerald",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:lapis_lazuli",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:amethyst_shard",
+					"weight": 3
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:golden_carrot"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"effects": [
+								{
+									"type": "minecraft:poison",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:saturation",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:hunger",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:luck",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:unluck",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:blindness",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								},
+								{
+									"type": "minecraft:darkness",
+									"duration": {
+										"type": "minecraft:uniform",
+										"max": 7.0,
+										"min": 3.0
+									}
+								}
+							],
+							"function": "minecraft:set_stew_effect"
+						}
+					],
+					"name": "minecraft:suspicious_stew"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:iron_sword"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:bow"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:arrow"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:tipped_arrow",
+					"weight": 2,
+					"functions": [
+				{
+					"function": "minecraft:set_potion",
+					"id": "minecraft:poison"
+				}
+			]
+				}
+			],
+			
+			"rolls": 1.0
+		}
+	],
+	"random_sequence": "wetland_whimsy:suspicious_mud_uncommon"
+}

@@ -1,0 +1,29 @@
+{
+  "type": "cobblemon:cooking_pot_shapeless",
+  "category": "medicines",
+  "ingredients": [
+    {
+      "item": "minecraft:apple"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+        "item": "minecraft:sugar"
+    },
+    {
+        "item": "cobblemon:pecha_berry"
+    },
+    {
+        "item": "cobblemon:pecha_berry"
+    },
+    {
+        "item": "cobblemon:pecha_berry"
+    }
+  ],
+  "result": {
+    "id": "cobblemon:sweet_apple"
+  },
+  "seasoningTag": "cobblemon:empty",
+  "seasoningProcessors": []
+}

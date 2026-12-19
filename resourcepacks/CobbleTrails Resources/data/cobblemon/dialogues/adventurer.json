@@ -1,0 +1,49 @@
+{
+    "speakers": {
+        "npc": {
+            "name": {
+                "type": "expression",
+                "expression": "q.npc.name"
+            },
+            "face": "q.npc.face();",
+            "gibber": {}
+        },
+        "player": {
+            "face": "q.player.face();",
+            "name": {
+                "type": "expression",
+                "expression": "q.player.username"
+            }
+        }
+    },
+    "pages": [
+        {
+            "speaker": "npc",
+            "lines": [
+                "Hi! I've been travelling a lot. Care to battle?"
+            ],
+            "auto-continue": {
+        "delay": 0.1
+
+            }
+        },
+        {
+            "speaker": "npc",
+            "lines": [
+                "OVER LEVEL 15"
+            ],
+            "input": {
+            "type": "none"
+            } 
+        },
+        {
+            "speaker": "npc",
+            "lines": [
+                "GOOD"
+            ],
+            "input": {
+            "type": "none"
+            } 
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "cobblemon:mystic_trainer_emerald_level",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:illager_trainer_poser",
+      "model": "cobblemon:illager_trainer.geo",
+      "texture": "cobblemon:textures/npcs/mystic_trainer_emerald_level.png",
+      "layers": []
+    }
+  ]
+}

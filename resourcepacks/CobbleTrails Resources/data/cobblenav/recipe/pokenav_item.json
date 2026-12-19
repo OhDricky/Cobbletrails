@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CLC",
+    "IRI",
+    "CPC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "P": {
+      "item": "galosphere:palladium_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "tag": "cobblemon:pokedex_screen"
+    },
+    "L": {
+      "item": "galosphere:lumiere_shard"
+    }
+  },
+  "result": {
+    "id": "cobblenav:pokenav_item_base"
+  }
+}

@@ -1,20 +1,20 @@
-filename = 'Modern Waystones Textures.zip'
+filename = 'Modern Waystones Textures 2.0 - RELEASE.zip'
 name = 'Modern Waystones Textures'
-side = 'client'
+side = ''
 x-prismlauncher-loaders = []
-x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.1'
+x-prismlauncher-version-number = '2.0'
 
 [download]
-hash = '3d7af10ea9698f55d6ff4d3fcd1726af60536eecc00eaee113cb406afa0f5fdf68bbbfb19b0efb64fa69d685144110c2c1e6b946c41ae712e2f60fa52b47d015'
+hash = '8932d36d967890c964d476d170889add2508a5e936ee62f9679733ae6360f5620f6d3d37f0fc78ac2d1d1dd83658ec0f14dcfc064de85bdd0d80b00be959b04b'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/34ewFafG/versions/S3WEHmRx/Modern Waystones Textures.zip'
+url = 'https://cdn.modrinth.com/data/34ewFafG/versions/DqLxfW70/Modern Waystones Textures 2.0 - RELEASE.zip'
 
 [update.modrinth]
 mod-id = '34ewFafG'
-version = 'S3WEHmRx'
+version = 'DqLxfW70'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'LOpKHB2A'

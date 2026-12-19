@@ -1,0 +1,42 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.villager_trainer.send_out": {
+			"animation_length": 1.7917,
+			"bones": {
+				"poke_ball": {
+					"scale": {
+						"0.0": [0, 0, 0],
+						"0.125": [0.5, 0.5, 0.5],
+						"1.6667": [0.5, 0.5, 0.5],
+						"1.7917": [0, 0, 0]
+					}
+				},
+				"arms": {
+					"relative_to": {
+						"rotation": "entity"
+					},
+					"rotation": {
+						"1.375": [0, 0, 0.01],
+						"1.5417": [-45, 0, 0],
+						"1.7083": [0, 0, 0.01]
+					}
+				}
+			}
+		},
+		"animation.villager_trainer.idle": {
+			"loop": true,
+			"bones": {
+				"leg_right": {
+					"rotation": ["math.r2d(math.cos(v.limb_swing * 38.17 + 180) * v.limb_swing_amount * 1.4)", 0, 0]
+				},
+				"leg_left": {
+					"rotation": ["math.r2d(math.cos(v.limb_swing * 38.17) * v.limb_swing_amount * 1.4)", 0, 0]
+				},
+				"poke_ball": {
+					"scale": 0
+				}
+			}
+		}
+	}
+}

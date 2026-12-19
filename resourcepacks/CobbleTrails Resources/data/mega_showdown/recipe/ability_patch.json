@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ccc",
+    "csc",
+    "bac"
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:ability_capsule"
+    },
+    "s": {
+      "item": "galosphere:bottle_of_spectre"
+    },
+    "b": {
+      "item": "minecraft:iron_ingot"
+    },
+    "c": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cobblemon:ability_patch"
+  }
+}

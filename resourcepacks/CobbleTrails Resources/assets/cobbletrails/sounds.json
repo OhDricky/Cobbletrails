@@ -1,0 +1,66 @@
+{
+  "mountaineer.death": {
+    "subtitle": "subtitles.cobbletrails.mountaineer.death",
+    "sounds": [
+      {
+        "name": "cobbletrails:mountaineer_death1",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      },
+      {
+        "name": "cobbletrails:mountaineer_death2",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      },
+      {
+        "name": "cobbletrails:mountaineer_death3",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      },
+      {
+        "name": "cobbletrails:mountaineer_death4",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  },
+  "mountaineer.hurt": {
+    "subtitle": "subtitles.cobbletrails.mountaineer.hurt",
+    "sounds": [
+      {
+        "name": "cobbletrails:mountaineer_hurt1",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      },
+      {
+        "name": "cobbletrails:mountaineer_hurt2",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      },
+      {
+        "name": "cobbletrails:mountaineer_hurt3",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      },
+      {
+        "name": "cobbletrails:mountaineer_hurt4",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      },
+      {
+        "name": "cobbletrails:mountaineer_hurt5",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  }
+}

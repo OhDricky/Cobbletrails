@@ -1,0 +1,27 @@
+{
+  "type": "cobblemon:cooking_pot_shapeless",
+  "category": "medicines",
+  "ingredients": [
+    {
+      "item": "wetland_whimsy:cooked_crawfish"
+    },
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+    	"item": "cobblemon:hearty_grains"
+    },
+    {
+        "item": "minecraft:beetroot"
+    },
+	{
+        "tag": "cobbletrails:bowl"
+    }
+  ],
+  "result": {
+    "id": "wetland_whimsy:gumbo",
+    "count": 1
+  },
+  "seasoningTag": "cobblemon:empty",
+  "seasoningProcessors": []
+}

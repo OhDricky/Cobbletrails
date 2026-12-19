@@ -1,0 +1,14 @@
+{
+ "type": "simple",
+  "max_trades": 4,
+  "price_multiplier": 0.2,
+  "price": {
+    "id": "minecraft:emerald",
+    "count": 16
+  },
+  "offer": {
+    "id": "ender_potions:potion_of_wormhole",
+    "count": 1
+  },
+  "level": 5
+}

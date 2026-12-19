@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:copper_block"
+    },
+    "D": {
+      "item": "minecraft:iron_door"
+    },
+    "I": {
+      "item": "minecraft:ice"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "supplementaries:cog_block"
+    }
+  },
+  "pattern": [
+    "CBC",
+    "DID",
+    "BRB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mega_showdown:rotom_fridge"
+  }
+}

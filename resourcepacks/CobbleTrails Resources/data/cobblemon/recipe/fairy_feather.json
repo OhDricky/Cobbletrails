@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "cobblemon:fairy_gem"
+        },
+        {
+            "item": "minecraft:feather"
+        },
+        {
+            "item": "galosphere:opal"
+        }
+    ],
+    "result": {
+        "id": "cobblemon:fairy_feather"
+    }
+}

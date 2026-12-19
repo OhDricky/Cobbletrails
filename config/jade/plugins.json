@@ -73,7 +73,7 @@
     "fossil_analyzer": true,
     "tm_machine": true,
     "pokemon_entity": true,
-    "berry_bush": false
+    "berry_bush": true
   },
   "jade": {
     "coordinates.rel": false,

@@ -1,0 +1,67 @@
+{
+  "pools": [
+   {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mega_showdown:mega_stone",
+          "weight": 1,
+          "conditions": [
+            {
+              "condition": "minecraft:random_chance",
+              "chance": 0.10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "cobblemon:sets/any_ancient_held_item",
+          "weight": 1
+        }
+      ],
+      "rolls": {
+        "max": 1,
+        "min": 0,
+        "type": "minecraft:uniform"
+      }
+    },
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "cobblemon:sets/any_evo_stone",
+          "weight": 1
+        }
+      ],
+      "rolls": {
+        "max": 1,
+        "min": 0,
+        "type": "minecraft:uniform"
+      }
+    },
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "cobblemon:sets/any_exp_candy",
+          "weight": 1
+        }
+      ],
+      "rolls": {
+        "max": 1,
+        "min": 1,
+        "type": "minecraft:uniform"
+      }
+    }
+  ],
+  "random_sequence": "cobblemon:sets/any_ancient_held_item",
+  "type": "minecraft:chest"
+}

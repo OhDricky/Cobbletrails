@@ -1,0 +1,26 @@
+{
+   "enabled": true,
+   "neededInstalledMods": [],
+   "neededUninstalledMods": [],
+   "spawns": [
+       {
+           "id": "articuno-1",
+           "pokemon": "articuno",
+           "presets": [
+               "natural",
+               "treetop"
+           ],
+           "type": "pokemon",
+           "context": "grounded",
+           "bucket": "ultra-rare",
+           "level": "65",
+           "weight": 3.5,
+           "condition": {
+            "canSeeSky": true,
+               "biomes": [
+                   "#cobblemon:is_snowy"
+               ]
+           }
+    }
+   ]
+}

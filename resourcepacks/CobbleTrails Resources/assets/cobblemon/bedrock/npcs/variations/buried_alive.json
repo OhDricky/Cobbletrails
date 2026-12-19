@@ -1,0 +1,13 @@
+{
+  "name": "cobblemon:buried_alive",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:buried_alive_poser",
+      "model": "cobblemon:buried_alive.geo",
+      "texture": "cobblemon:textures/npcs/buried_alive.png",
+      "layers": []
+    }
+  ]
+}

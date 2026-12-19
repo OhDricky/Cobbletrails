@@ -1,0 +1,142 @@
+{
+  "hitbox": "player",
+  "canDespawn": true,
+  "isMovable": true,
+  "isInvulnerable": false,
+  "isLeashable": false,
+  "allowProjectileHits": true,
+  "battleConfiguration": {
+    "canChallenge": true
+  },
+  "skill": 5,
+  "autoHealParty": true,
+  "randomizePartyOrder": false,
+  "hideNameTag": true,
+  "ai": [
+    {
+      "type": "cobblemon:apply_behaviours",
+      "behaviours": [
+        "cobblemon:core",
+        "cobblemon:chats",
+        "cobblemon:battler", 
+        "cobblemon:looks_around",
+        "cobblemon:wanders",
+        "cobblemon:panics",
+        "cobblemon:battle_scripts"
+      ]
+    },
+     {
+      "type": "set_variables",
+      "variableValues": {
+        "on_player_wins": "'q.run_script(\\'cobblemon:rancher_trainer_stone_level_defeated\\');'"
+      }
+    }
+  ],
+    "resourceIdentifier": "cobblemon:rancher_trainer_stone_level",
+    "interaction": {
+        "type": "dialogue",
+        "dialogue": "cobblemon:generic_trainer_interact_stone"
+    },
+    "names": [
+        "Rancher"
+    ],
+    "party": {
+        "type": "pool",
+        "minPokemon": "1",
+        "maxPokemon": "3",
+        "isStatic": false,
+        "useFixedRandom": true,
+        "pool": [
+            {
+              "pokemon": "rattata",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "wooloo",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "mareep",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "lechonk",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "deerling",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "cottonee",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "mudbray",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "bunnelby",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "patrat",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "zigzagoon",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "yungoos",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "eevee",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "growlithe",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "ponyta",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "tandemaus",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+             {
+              "pokemon": "nickit",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "elekid",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            },
+            {
+              "pokemon": "hoppip",
+              "weight": 1,
+              "level": "q.random(8, 9, 10, 11, 12, 13, 14, 15, 16)"
+            }
+        ]
+    }
+}

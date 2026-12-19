@@ -1,0 +1,39 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "supplementaries:flag",
+      "flag": "bomb"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "supplementaries:flag",
+      "flag": "bomb"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "bomb",
+  "pattern": [
+    " 12",
+    "i0i",
+    " 1 "
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:gunpowder"
+    },
+    "1": {
+      "item": "galosphere:palladium_ingot"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "2": {
+      "tag": "c:strings"
+    }
+  },
+  "result": {
+    "id": "supplementaries:bomb",
+    "count": 2
+  }
+}
